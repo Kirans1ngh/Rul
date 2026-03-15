@@ -1,0 +1,7 @@
+/ExampleDC_C1.mat
+/implementation_plan.md
+/Readme.txt
+/walkthrough.md
+*.mat
+*.pkl
+__pycache__/
